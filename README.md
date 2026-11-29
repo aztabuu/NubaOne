@@ -1,4 +1,4 @@
-# NubaOne
+# NubaOne: todo en un solo lugar
 <p align="center">
   <img src="docs/img/logo1.png" alt="Logo NubaOne" width="300">
 </p>
