@@ -1,4 +1,9 @@
 # NubaOne
+<p align="center">
+  <img src="docs/img/logo1.png" alt="Logo NubaOne" width="300">
+</p>
+
+
 El repositorio de NubaOne es privado, pero este repositorio deja pública la documentación de cómo funciona la aplicación móvil.
 El índice de la documentación está disponible en [Documentación de la aplicación](./docs/README.md).
 
@@ -8,3 +13,10 @@ NubaOne es un gestor inteligente y balanceador de almacenamiento multicuenta par
 
 NubaOne es un espacio unificado que suma las capacidades de las cuentas de Drive en una sola interfaz, pudiendo acceder, buscar globalmente y organizar en carpetas virtuales sin importar la cuenta de origen, junto a un algoritmo de distribución equitativa que guarda archivos donde haya un mayor cupo disponible.
 
+<p align="center">
+  <img src="docs/img/pantalla_registro.jpg" alt="Registro" width="190" />
+  <img src="docs/img/pantalla_cuentas_vinculadas.jpg" alt="Cuentas" width="190" />
+  <img src="docs/img/pantalla_unificada.jpg" alt="Búsqueda" width="190" />
+  <img src="docs/img/pantalla_subida.jpg" alt="Subida de archivo" width="190" />
+  <img src="docs/img/pantalla_detalle.jpg" alt="Detalle de archivo" width="190" />
+</p>
