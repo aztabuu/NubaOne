@@ -1,1 +1,8 @@
 # NubaOne
+El repositorio de NubaOne es privado, pero este repositorio deja pública la documentación de cómo funciona la aplicación móvil.
+El índice de la documentación está disponible en [Documentación de la aplicación](./docs/README.md)
+Creado por Cristian Quintanilla, Luka Caric, Nikolaj Hansen y Amaro Vergara.
+
+NubaOne es un gestor inteligente y balanceador de almacenamiento multicuenta para Google Drive. Google Drive otorga 15 GB gratuitos para una cuenta registrada, agotándose rápidamente el espacio con la subida de fotos, respaldos y documentos. Los usuarios crean múltiples correos para obtener más espacio, lo que dispersa y pierde el rastro de sus archivos, llevando a una gestión manual tediosa a la hora de cambiar entre cuentas no pudiendo ver el espacio consolidado.
+
+NubaOne es un espacio unificado que suma las capacidades de las cuentas de Drive en una sola interfaz, pudiendo acceder, buscar globalmente y organizar en carpetas virtuales sin importar la cuenta de origen, junto a un algoritmo de distribución equitativa que guarda archivos donde haya un mayor cupo disponible.
